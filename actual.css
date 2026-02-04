@@ -1,0 +1,318 @@
+:root {
+    /* ===============================
+       Page / global
+       =============================== */
+
+    --color-pageBackground: #1e1e2e;
+    --color-pageBackgroundModalActive: #181825;
+    --color-pageBackgroundTopLeft: #1e1e2e;
+    --color-pageBackgroundBottomRight: #11111b;
+    --color-pageBackgroundLineTop: #313244;
+    --color-pageBackgroundLineMid: #1e1e2e;
+    --color-pageBackgroundLineBottom: #11111b;
+
+    --color-pageText: #cdd6f4;
+    --color-pageTextLight: #e6ebff;
+    --color-pageTextSubdued: #a6adc8;
+    --color-pageTextDark: #e6ebff;
+    --color-pageTextPositive: #a6e3a1;
+    --color-pageTextLink: #89b4fa;
+    --color-pageTextLinkLight: #b4befe;
+
+    /* ===============================
+       Cards
+       =============================== */
+
+    --color-cardBackground: #181825;
+    --color-cardBorder: #45475a;
+    --color-cardShadow: rgba(0, 0, 0, 0.5);
+
+    /* ===============================
+       Tables
+       =============================== */
+
+    --color-tableBackground: #1e1e2e;
+    --color-tableRowBackgroundHover: #313244;
+
+    --color-tableText: #cdd6f4;
+    --color-tableTextLight: #e6ebff;
+    --color-tableTextSubdued: #a6adc8;
+    --color-tableTextSelected: #e6ebff;
+    --color-tableTextHover: #bac2de;
+    --color-tableTextInactive: #9399b2;
+
+    --color-tableHeaderText: #e6ebff;
+    --color-tableHeaderBackground: #181825;
+
+    --color-tableBorder: #181825;
+    --color-tableBorderSelected: #585b70;
+    --color-tableBorderHover: #89b4fa;
+    --color-tableBorderSeparator: #45475a;
+
+    --color-tableRowBackgroundHighlight: #313244;
+    --color-tableRowBackgroundHighlightText: #ffffff;
+
+    --color-tableRowHeaderBackground: #181825;
+    --color-tableRowHeaderText: #cdd6f4;
+
+    /* ===============================
+       Sidebar
+       =============================== */
+
+    --color-sidebarBackground: #181825;
+
+    --color-sidebarItemBackgroundPending: #f9e2af;
+    --color-sidebarItemBackgroundPositive: #a6e3a1;
+    --color-sidebarItemBackgroundFailed: #f38ba8;
+    --color-sidebarItemBackgroundHover: #313244;
+
+    --color-sidebarItemAccentSelected: #89b4fa;
+    --color-sidebarItemText: #cdd6f4;
+    --color-sidebarItemTextSelected: #89b4fa;
+
+    /* ===============================
+       Menus
+       =============================== */
+
+    --color-menuBackground: #181825;
+    --color-menuItemBackground: #1e1e2e;
+    --color-menuItemBackgroundHover: #313244;
+
+    --color-menuItemText: #cdd6f4;
+    --color-menuItemTextHover: #e6ebff;
+    --color-menuItemTextSelected: #89b4fa;
+    --color-menuItemTextHeader: #89b4fa;
+
+    --color-menuBorder: #45475a;
+    --color-menuBorderHover: #89b4fa;
+    --color-menuKeybindingText: #a6adc8;
+
+    --color-menuAutoCompleteBackground: #181825;
+    --color-menuAutoCompleteBackgroundHover: #313244;
+    --color-menuAutoCompleteText: #cdd6f4;
+    --color-menuAutoCompleteTextHover: #e6ebff;
+    --color-menuAutoCompleteTextHeader: #89b4fa;
+    --color-menuAutoCompleteItemTextHover: #e6ebff;
+    --color-menuAutoCompleteItemText: #cdd6f4;
+
+    /* ===============================
+       Modals
+       =============================== */
+
+    --color-modalBackground: #1e1e2e;
+    --color-modalBorder: #45475a;
+
+    /* ===============================
+       Mobile
+       =============================== */
+
+    --color-mobileHeaderBackground: #181825;
+    --color-mobileHeaderText: #cdd6f4;
+    --color-mobileHeaderTextSubdued: #a6adc8;
+    --color-mobileHeaderTextHover: rgba(255, 255, 255, 0.08);
+
+    --color-mobilePageBackground: #1e1e2e;
+    --color-mobileNavBackground: #181825;
+    --color-mobileNavItem: #a6adc8;
+    --color-mobileNavItemSelected: #89b4fa;
+
+    --color-mobileAccountShadow: #11111b;
+    --color-mobileAccountText: #cdd6f4;
+    --color-mobileTransactionSelected: #89b4fa;
+
+    --color-mobileViewTheme: #89b4fa;
+    --color-mobileConfigServerViewTheme: #b4befe;
+
+    /* ===============================
+       Markdown
+       =============================== */
+
+    --color-markdownNormal: #cba6f7;
+    --color-markdownDark: #b4befe;
+    --color-markdownLight: #f5c2e7;
+
+    /* ===============================
+       Buttons – menu
+       =============================== */
+
+    --color-buttonMenuText: #bac2de;
+    --color-buttonMenuTextHover: #e6ebff;
+    --color-buttonMenuBackground: transparent;
+    --color-buttonMenuBackgroundHover: rgba(255, 255, 255, 0.08);
+    --color-buttonMenuBorder: #45475a;
+
+    --color-buttonMenuSelectedText: #1e1e2e;
+    --color-buttonMenuSelectedTextHover: #1e1e2e;
+    --color-buttonMenuSelectedBackground: #89b4fa;
+    --color-buttonMenuSelectedBackgroundHover: #74c7ec;
+    --color-buttonMenuSelectedBorder: #89b4fa;
+
+    /* ===============================
+       Buttons – primary
+       =============================== */
+
+    --color-buttonPrimaryText: #1e1e2e;
+    --color-buttonPrimaryTextHover: #1e1e2e;
+    --color-buttonPrimaryBackground: #89b4fa;
+    --color-buttonPrimaryBackgroundHover: #74c7ec;
+    --color-buttonPrimaryBorder: #89b4fa;
+    --color-buttonPrimaryShadow: rgba(0, 0, 0, 0.6);
+
+    --color-buttonPrimaryDisabledText: #6c7086;
+    --color-buttonPrimaryDisabledBackground: #45475a;
+    --color-buttonPrimaryDisabledBorder: #45475a;
+
+    /* ===============================
+       Buttons – normal
+       =============================== */
+
+    --color-buttonNormalText: #cdd6f4;
+    --color-buttonNormalTextHover: #e6ebff;
+    --color-buttonNormalBackground: #181825;
+    --color-buttonNormalBackgroundHover: #313244;
+    --color-buttonNormalBorder: #45475a;
+    --color-buttonNormalShadow: rgba(0, 0, 0, 0.4);
+
+    --color-buttonNormalSelectedText: #1e1e2e;
+    --color-buttonNormalSelectedBackground: #89b4fa;
+
+    --color-buttonNormalDisabledText: #6c7086;
+    --color-buttonNormalDisabledBackground: #181825;
+    --color-buttonNormalDisabledBorder: #45475a;
+
+    /* ===============================
+       Buttons – bare
+       =============================== */
+
+    --color-buttonBareText: #cdd6f4;
+    --color-buttonBareTextHover: #e6ebff;
+    --color-buttonBareBackground: transparent;
+    --color-buttonBareBackgroundHover: rgba(255, 255, 255, 0.08);
+    --color-buttonBareBackgroundActive: rgba(255, 255, 255, 0.15);
+    --color-buttonBareDisabledText: #6c7086;
+    --color-buttonBareDisabledBackground: transparent;
+
+    /* ===============================
+       Calendar
+       =============================== */
+
+    --color-calendarText: #e6ebff;
+    --color-calendarBackground: #181825;
+    --color-calendarItemText: #cdd6f4;
+    --color-calendarItemBackground: #313244;
+    --color-calendarSelectedBackground: #89b4fa;
+    --color-calendarCellBackground: #1e1e2e;
+
+    /* ===============================
+       Notices / warnings / errors
+       =============================== */
+
+    --color-noticeBackground: #1d352a;
+    --color-noticeBackgroundLight: #233b32;
+    --color-noticeBackgroundDark: #2f7f6f;
+    --color-noticeText: #a6e3a1;
+    --color-noticeTextLight: #a6e3a1;
+    --color-noticeTextDark: #cdd6f4;
+    --color-noticeTextMenu: #a6e3a1;
+    --color-noticeBorder: #2f7f6f;
+
+    --color-warningBackground: #45475a;
+    --color-warningText: #f9e2af;
+    --color-warningTextLight: #f9e2af;
+    --color-warningTextDark: #e6ebff;
+    --color-warningBorder: #f9e2af;
+
+    --color-errorBackground: #2a1c1f;
+    --color-errorText: #f38ba8;
+    --color-errorTextDark: #eba0ac;
+    --color-errorTextDarker: #cdd6f4;
+    --color-errorTextMenu: #f38ba8;
+    --color-errorBorder: #f38ba8;
+
+    /* ===============================
+       Upcoming / forms
+       =============================== */
+
+    --color-upcomingBackground: #313244;
+    --color-upcomingText: #cdd6f4;
+    --color-upcomingBorder: #45475a;
+
+    --color-formLabelText: #89b4fa;
+    --color-formLabelBackground: #181825;
+
+    --color-formInputBackground: #1e1e2e;
+    --color-formInputBackgroundSelected: #181825;
+    --color-formInputBackgroundSelection: #89b4fa;
+
+    --color-formInputBorder: #45475a;
+    --color-formInputBorderSelected: #89b4fa;
+    --color-formInputShadowSelected: #89b4fa;
+
+    --color-formInputText: #cdd6f4;
+    --color-formInputTextSelected: #1e1e2e;
+    --color-formInputTextPlaceholder: #a6adc8;
+    --color-formInputTextPlaceholderSelected: #bac2de;
+    --color-formInputTextSelection: #313244;
+    --color-formInputTextReadOnlySelection: #313244;
+    --color-formInputTextHighlight: #f9e2af;
+
+    /* ===============================
+       Checkboxes
+       =============================== */
+
+    --color-checkboxText: #1e1e2e;
+    --color-checkboxBackgroundSelected: #89b4fa;
+    --color-checkboxBorderSelected: #89b4fa;
+    --color-checkboxShadowSelected: #89b4fa;
+    --color-checkboxToggleBackground: #45475a;
+    --color-checkboxToggleBackgroundSelected: #89b4fa;
+    --color-checkboxToggleDisabled: #6c7086;
+
+    /* ===============================
+       Pills
+       =============================== */
+
+    --color-pillBackground: #181825;
+    --color-pillBackgroundLight: #1e1e2e;
+    --color-pillText: #cdd6f4;
+    --color-pillTextHighlighted: #89b4fa;
+    --color-pillBorder: #45475a;
+    --color-pillBorderDark: #313244;
+    --color-pillBackgroundSelected: #313244;
+    --color-pillTextSelected: #e6ebff;
+    --color-pillBorderSelected: #89b4fa;
+    --color-pillTextSubdued: #a6adc8;
+
+    /* ===============================
+       Reports
+       =============================== */
+
+    --color-reportsRed: #f38ba8;
+    --color-reportsBlue: #89b4fa;
+    --color-reportsGreen: #a6e3a1;
+    --color-reportsGray: #6c7086;
+    --color-reportsLabel: #cdd6f4;
+    --color-reportsInnerLabel: #bac2de;
+
+    /* ===============================
+       Notes / budget / misc
+       =============================== */
+
+    --color-noteTagBackground: #313244;
+    --color-noteTagBackgroundHover: #45475a;
+    --color-noteTagDefault: #cdd6f4;
+    --color-noteTagText: #cdd6f4;
+
+    --color-budgetOtherMonth: #181825;
+    --color-budgetCurrentMonth: #1e1e2e;
+    --color-budgetHeaderOtherMonth: #181825;
+    --color-budgetHeaderCurrentMonth: #1e1e2e;
+
+    --color-floatingActionBarBackground: #181825;
+    --color-floatingActionBarBorder: #45475a;
+    --color-floatingActionBarText: #cdd6f4;
+
+    --color-tooltipText: #cdd6f4;
+    --color-tooltipBackground: #181825;
+    --color-tooltipBorder: #45475a;
+}
